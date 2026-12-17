@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chunav Dutta | Professional Profile</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .bio {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1.1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      background: var(--card-bg);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      background-color: var(--bg-color);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.2rem 0.6rem;
+      background: #e0e7ff;
+      color: #1e40af;
+      border-radius: 999px;
+      margin-right: 0.35rem;
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header, section {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Chunav Dutta</h1>
+      <p class="subtitle">Master of Engineering Candidate &bull; Telecommunications &amp; AI Privacy Researcher</p>
+      <p class="bio">
+        Graduate engineering student at the University of Ottawa with eight years of industry experience in project leadership, technical reporting, and telecommunications. Focused on machine learning privacy safeguards, enterprise LLM governance, and optical/wireless systems.
+      </p>
+      <div class="links">
+        <a href="https://github.com/YOUR-USERNAME" class="btn btn-primary" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN" class="btn btn-outline" target="_blank">LinkedIn</a>
+        <a href="mailto:your.email@example.com" class="btn btn-outline">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured Projects &amp; Research</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>FITME Virtual Sizing Platform</h3>
+          <p>First-place category award winner for customer-validated virtual clothing try-on and sizing architecture.</p>
+          <span class="tag">Product Strategy</span>
+          <span class="tag">Entrepreneurship</span>
+        </div>
+
+        <div class="card">
+          <h3>ML/DL Privacy &amp; PII Protection</h3>
+          <p>Book chapter and research exploring deep learning safeguards for Personally Identifiable Information and enterprise LLM confidentiality.</p>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Data Privacy</span>
+        </div>
+
+        <div class="card">
+          <h3>WDM Mesh Networks &amp; VLSI</h3>
+          <p>Master's thesis research on Wavelength Division Multiplexing mesh architectures alongside undergraduate VLSI design.</p>
+          <span class="tag">Optical Networks</span>
+          <span class="tag">Telecom</span>
+        </div>
+
+        <div class="card">
+          <h3>Enterprise LLM Governance</h3>
+          <p>Framework analyzing confidentiality risks, data-handling policies, and mitigation controls for organizational AI adoption.</p>
+          <span class="tag">AI Governance</span>
+          <span class="tag">Risk Analysis</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Competencies</h2>
+      <div>
+        <span class="tag">Python &amp; ML Workflows</span>
+        <span class="tag">Optical &amp; Wireless Communications</span>
+        <span class="tag">Enterprise Data Privacy</span>
+        <span class="tag">Technical Documentation</span>
+        <span class="tag">Project Management</span>
+        <span class="tag">APEGS Member-in-Training</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Chunav Dutta &bull; Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+
+</body>
+</html>
